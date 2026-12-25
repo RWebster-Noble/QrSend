@@ -2,10 +2,10 @@
   "dependencies": {
     "@netlify/blobs": "^11.1.15",
     "@netlify/functions": "^7.1.1",
-    "netlify": "^27.31.0",
+    "netlify": "^27.33.0",
     "pusher": "^5.3.4"
   },
   "devDependencies": {
-    "netlify-cli": "^27.31.0"
+    "netlify-cli": "^27.33.0"
   }
 }
